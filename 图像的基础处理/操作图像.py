@@ -3,7 +3,7 @@ import cv2
 import matplotlib.pyplot as plt
 import numpy as np
 
-img_path = "D:/image_xiangmu/image/1.png"
+img_path = "/image/1.png"
 # img = cv2.imread(img_path)
 # print(type(img))
 # print(img)

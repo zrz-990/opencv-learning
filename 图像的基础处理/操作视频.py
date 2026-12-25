@@ -5,7 +5,7 @@ from pygments.styles import vs
 
 # #视频处理步骤：
 # #先创建VideoCapture对象（使用数据对象或者摄像头来作为数据来源）
-vc_path = r"D:\image_xiangmu\image\vc\vc1.mp4"#视频的地址
+vc_path = r"/image/vc/vc1.mp4"  #视频的地址
 vc = cv2.VideoCapture(vc_path)#创建VideoCapture对象
 if not vc.isOpened():
     print("无视频",vc_path)

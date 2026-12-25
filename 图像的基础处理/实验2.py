@@ -2,7 +2,7 @@
 import cv2
 import numpy as np
 
-img1_path = r"D:\image_xiangmu\image\lena.png"
+img1_path = r"/image/lena.png"
 img1 = cv2.imread(img1_path,cv2.IMREAD_COLOR)
 #先创建一个黑白掩码有一个白色的矩阵
 w,r = img1.shape[:2]

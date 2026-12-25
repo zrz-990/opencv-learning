@@ -2,8 +2,8 @@
 import numpy as np
 import cv2
 
-img_path_1 = "D:/image_xiangmu/image/1.png"
-img_path_2 = "D:/image_xiangmu/image/3.png"
+img_path_1 = "/image/1.png"
+img_path_2 = "/image/3.png"
 img1 = cv2.imread(img_path_1,cv2.IMREAD_REDUCED_COLOR_2)
 img2 = cv2.imread(img_path_2,cv2.IMREAD_REDUCED_COLOR_2)
 # #两个数组形状一致（或能广播成一致）；才能加

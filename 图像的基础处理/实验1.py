@@ -1,7 +1,7 @@
 #为人物打码
 import cv2
 
-img_path = f"D:\image_xiangmu\image\lena.png"
+img_path = f"/image/lena.png"
 src1 = cv2.imread(img_path,cv2.IMREAD_COLOR)
 # cv2.imshow("lena",src1)
 # src1[290:350,290:430] = 0#前一个比例是上下#第二个比例是左右#起始行:结束行

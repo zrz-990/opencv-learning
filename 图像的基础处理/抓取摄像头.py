@@ -6,7 +6,7 @@ size = (
     int(vc.get(cv2.CAP_PROP_FRAME_WIDTH)),
     int(vc.get(cv2.CAP_PROP_FRAME_HEIGHT))
 )
-vw = cv2.VideoWriter("image/vc/cv3.avi",  #读取视频
+vw = cv2.VideoWriter("../image/vc/cv3.avi",  #读取视频
                      cv2.VideoWriter_fourcc("X","V","I","D"),
                      fps, size)
 success, frame = vc.read()
