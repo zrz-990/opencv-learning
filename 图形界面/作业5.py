@@ -9,12 +9,12 @@ drawing = False#用来表明左键是否正在被摁住
 
 def mouseCallback(event, x, y, flags, param):
     global x_last,y_last,drawing
-    if event == cv2.EVENT_LBUTTONDOWN:
+    if event == cv2.EVENT_LBUTTONDOWN:#摁下左键
         drawing = True
         x_last, y_last = x, y#记录上一次x，y的坐标用于画线
-        cv2.circle(img1, (x, y), 5, (0,0,255), 0)
-    elif event == cv2.EVENT_MOUSEMOVE:
-        if drawing and (flags & cv2.EVENT_FLAG_LBUTTON):
+        cv2.circle(img1, (x, y), 5, (0,0,255), 0)#画一个园
+    elif event == cv2.EVENT_MOUSEMOVE:#鼠标移动
+        if drawing and (flags & cv2.EVENT_FLAG_LBUTTON):#如果画笔存在并且一直摁着左键
             cv2.line(img1, (x_last, y_last), (x,y), (0,0,255), 2)
             x_last, y_last = x, y
     elif event == cv2.EVENT_LBUTTONUP:
