@@ -2,21 +2,20 @@
 import cv2
 import numpy as np
 
-img1 = np.zeros((512,512,3), np.uint8)+255
+img1 = np.zeros((512,512,3), np.uint8)+255#创建白色画布
 
-
-x_last,y_last = -1,-1
-drawing = False
+x_last,y_last = -1,-1#初始是鼠标的位置在画外
+drawing = False#用来表明左键是否正在被摁住
 
 def mouseCallback(event, x, y, flags, param):
     global x_last,y_last,drawing
     if event == cv2.EVENT_LBUTTONDOWN:
         drawing = True
-        x_last, y_last = x, y
-        cv2.circle(img1, (x, y), 5, (0,0,255), -1)
+        x_last, y_last = x, y#记录上一次x，y的坐标用于画线
+        cv2.circle(img1, (x, y), 5, (0,0,255), 0)
     elif event == cv2.EVENT_MOUSEMOVE:
         if drawing and (flags & cv2.EVENT_FLAG_LBUTTON):
-            cv2.circle(img1, (x, y), 5, (0, 0, 255), -1)
+            cv2.line(img1, (x_last, y_last), (x,y), (0,0,255), 2)
             x_last, y_last = x, y
     elif event == cv2.EVENT_LBUTTONUP:
         drawing = False
